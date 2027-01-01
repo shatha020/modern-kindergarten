@@ -1,0 +1,13 @@
+# Local runtime configuration and private data
+.env
+.env.*
+!.env.example
+*.log
+*.sql
+*.sqlite*
+*.zip
+*.mp4
+*.pptx
+.DS_Store
+.idea/
+.vscode/
