@@ -8,7 +8,7 @@ Modern Kindergarten is an educational website prototype designed to introduce a 
 
 The concept combines early education, play-based learning, a safe environment, healthy nutrition, and family-oriented information. The academic study also proposed Islamic education and Qur'an memorization, supervised transportation, and accessible tuition as part of the kindergarten concept.
 
-This is an archived student project, not a live kindergarten website or a real registration service.
+This is an academic website prototype, not a live kindergarten website or a real registration service.
 
 ## Features
 
@@ -33,7 +33,7 @@ This is an archived student project, not a live kindergarten website or a real r
 | jQuery & Owl Carousel 2.3.4 | Gallery carousel |
 | Bootstrap Icons & Font Awesome | UI icons |
 
-MySQL was mentioned in the original academic presentation. No MySQL schema, database connection, authentication backend, or form-processing implementation was included in the archived source. The registration, login, reset-password and contact screens are interface prototypes.
+Registration, login, password reset and contact are interface prototypes. The project does not include authentication, a database connection or form processing. Do not enter real personal information.
 
 ## My role
 
@@ -53,7 +53,7 @@ modern-kindergarten/
   sec-gallary.php     Gallery carousel and lightbox
   login.php           Login and reset-password prototype
   register.php        Child registration prototype
-  images/             Supplied project logo and gallery/background images
+  images/             Project logo and gallery/background images
 ```
 
 ## Run locally
@@ -64,18 +64,8 @@ A PHP runtime and internet access for the CDN-hosted UI libraries are required.
 php -S localhost:8000
 ```
 
-Open `http://localhost:8000/index.php`. The publication copy has been statically reviewed; a PHP runtime was not available to verify its full execution.
-
-## Publication notes
-
-The archived project is retained separately. For this portfolio edition:
-
-- Fictional contact details and legacy analytics configuration were removed.
-- The consistent Modern Kindergarten name and a valid local logo reference replaced legacy placeholders.
-- The supplied gallery and background images are retained to preserve the original design. The original video and presentation remain in the private archive.
-- The forms are explicitly non-operational. Do not enter real personal information, children's details, or credentials.
-- No independent open-source license has been added to this project.
+Open `http://localhost:8000/index.php`. Full PHP runtime execution has not been verified.
 
 ## Future development
 
-A future production version would require a secure parent portal, authentication, protected data storage, form handling, verified media rights, multilingual support, and accessible event and feedback features.
+A future production version would require a secure parent portal, authentication, protected data storage, form handling, multilingual support, and accessible event and feedback features.
